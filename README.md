@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Abre `http://localhost:5173/`
+Abre `http://localhost:5173/revolucionenrosa/`
 
 ## Build
 
@@ -26,7 +26,7 @@ npm run preview
 
 El workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) publica automáticamente en cada push.
 
-**URL esperada:** raíz del dominio (`https://tudominio.com/`). En GitHub Pages configura un dominio personalizado en Settings → Pages, o usa un repo `usuario.github.io`.
+**URL esperada:** `https://jmilo13.github.io/revolucionenrosa/`
 
 ## Estructura
 

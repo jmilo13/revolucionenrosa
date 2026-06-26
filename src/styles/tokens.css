@@ -1,0 +1,16 @@
+:root {
+  --pink-500: #ff1493;
+  --pink-400: #ff55a3;
+  --pink-600: #e0107a;
+  --pink-100: #ffe4f0;
+  --pink-900: #8b0050;
+  --black: #000000;
+  --white: #ffffff;
+  --gray-100: #f5f5f5;
+  --gray-300: #d4d4d4;
+  --gray-700: #404040;
+  --shadow: 0 4px 20px rgba(255, 20, 147, 0.25);
+  --radius: 12px;
+  --tap-min: 44px;
+  --max-width: 640px;
+}

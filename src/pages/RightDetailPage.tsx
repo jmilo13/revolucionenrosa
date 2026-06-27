@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { getRightById, INSTAGRAM_URL } from '../content'
 import { rightToSupport } from '../content/stateSupport'
 import { DetailSection } from '../components/DetailSection'
+import { LegalOptionsList } from '../components/LegalOptionsList'
 import { RelatedSupportCallout } from '../components/RelatedSupportCallout'
 
 export function RightDetailPage() {
@@ -53,12 +54,7 @@ export function RightDetailPage() {
           </a>
           .
         </p>
-        {right.legalOptions.map((option) => (
-          <div key={option.label} className="legal-option">
-            <p className="legal-option__label">{option.label}</p>
-            <p className="legal-option__action">{option.action}</p>
-          </div>
-        ))}
+        <LegalOptionsList options={right.legalOptions} />
       </DetailSection>
 
       {relatedSupport && relatedSupport.length > 0 && (

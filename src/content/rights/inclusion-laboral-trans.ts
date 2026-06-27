@@ -1,5 +1,8 @@
 import type { Right } from '../types'
 
+const ACCION_POPULAR_TRANS_URL =
+  'https://jmilo13.github.io/accionpopulartrans/'
+
 export const inclusionLaboralTrans: Right = {
   id: 'inclusion-laboral-trans',
   title: 'Protección laboral para personas trans',
@@ -16,8 +19,15 @@ export const inclusionLaboralTrans: Right = {
     'Recorte del 40% al gasto público afecta secretarías distritales que vinculan laboralmente.',
   ],
   defendIntro:
-    'Conseguir y mantener un empleo digno es lucha diaria. Compartir experiencias laborales en red ayuda a detectar y denunciar discriminación.',
+    'Conseguir y mantener un empleo digno es lucha diaria. Hoy hay una acción popular en Bogotá para exigir que el Distrito cumpla la Meta 84 de vinculación laboral trans.',
   legalOptions: [
+    {
+      label: 'Acción popular — Meta 84 (Bogotá)',
+      action:
+        'El Distrito prometió contratar más personas trans en entidades públicas y no cumple. Puedes ser accionante o firmar en apoyo a esta medida activa impulsada por el Consejo Consultivo LGBTI y CULTIVA.',
+      resourceUrl: ACCION_POPULAR_TRANS_URL,
+      resourceLabel: 'Participar en la acción popular (Meta 84)',
+    },
     {
       label: 'Inspección de Trabajo',
       action:

@@ -8,6 +8,8 @@ export type PopulationId =
 export interface LegalOption {
   label: string
   action: string
+  resourceUrl?: string
+  resourceLabel?: string
 }
 
 export interface Right {

@@ -23,6 +23,10 @@ export function getRightById(id: string): Right | undefined {
   return rights[id]
 }
 
+export const TUTELA_GUIDE_URL = 'https://www.temblores.org/guia-accion-tutela'
+export const ACCION_POPULAR_TRANS_URL =
+  'https://jmilo13.github.io/accionpopulartrans/'
+
 export const INSTAGRAM_URL = 'https://www.instagram.com/revolucion.en.rosa/'
 export const YOUTUBE_URL =
   'https://www.youtube.com/@Revoluci%C3%B3nenRosa/videos'

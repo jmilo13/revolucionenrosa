@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { INSTAGRAM_URL } from '../content'
 import { getStateSupportById } from '../content/stateSupport'
 import { DetailSection } from '../components/DetailSection'
+import { LegalOptionsList } from '../components/LegalOptionsList'
 
 export function SupportDetailPage() {
   const { id } = useParams<{ id: string }>()
@@ -51,12 +52,7 @@ export function SupportDetailPage() {
           </a>
           .
         </p>
-        {item.legalOptions.map((option) => (
-          <div key={option.label} className="legal-option">
-            <p className="legal-option__label">{option.label}</p>
-            <p className="legal-option__action">{option.action}</p>
-          </div>
-        ))}
+        <LegalOptionsList options={item.legalOptions} />
       </DetailSection>
 
       <Link className="btn-back" to="/">
